@@ -1,145 +1,134 @@
-<!-- ========================= PROFILE BANNER ========================= -->
-<!-- <p align="center">
-  <img src="https://i.imgur.com/0Oa3oc2.jpeg"
-       alt="Profile Banner"
-       style="border-radius:12px; width:100%; max-width:1200px;" />
-</p> -->
+<a href="https://kaiserfahim.vercel.app/developing"><img src="assets/header.svg" width="100%" alt="Kaiser Fahim. I build for real users. Full-stack products and the game servers behind them. CSE graduate of BRAC University, Dhaka, Bangladesh." /></a>
+
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/KaiserFahim/KaiserFahim/main/assets/KaiserFahimIntro.gif"
-    alt="Profile Banner"
-    width="100%" />
+  <a href="https://kaiserfahim.vercel.app/developing"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://raw.githubusercontent.com/KaiserFahim/Kaiser-Portfolio-Database/main/cv/kaiser-fahim-cv.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="mailto:kaiser.fahim.12@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kaiserfahim/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://discord.com/users/315165621765537795"><b>Discord</b></a>
 </p>
 
-<h1 align="center">Kaiser Fahim</h1>
-<p align="center">Developer • Student • Organizer</p>
+I'm a backend and full-stack developer who builds web products, then runs the servers and databases underneath them. Most of my recent work is for a Minecraft network: its website, its store and custom Java plugins for the server.
 
-<!-- ========================= TYPING ANIMATION ========================= -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=22&duration=2500&pause=800&center=true&vCenter=true&width=760&lines=Developer+from+Bangladesh;Working+on+Multiple+Projects;Learning+Something+New+Every+Day;Passionate+About+Coding+and+Creativity" />
-</p>
+<img src="https://raw.githubusercontent.com/KaiserFahim/KaiserFahim/main/assets/KaiserFahimIntro.gif" width="100%" alt="Kaiser Fahim animated intro" />
 
-<!-- ========================= CONTACT + VIEWS ========================= -->
-<p align="center">
-  <a href="mailto:kaiser.fahim.12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-kaiser.fahim.12@gmail.com-red?style=flat-square&logo=gmail" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=KaiserFahim&style=flat-square" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=KaiserFahim.KaiserFahim" />
-</p>
+## Minecraft Bangladesh
+
+<a href="https://www.minecraftbangladesh.com/"><img src="assets/projects/bms-home.jpg" width="100%" alt="Minecraft Bangladesh home page: pixel-art aurora background, join, store and vote buttons and a walking player model" /></a>
+
+**[minecraftbangladesh.com](https://www.minecraftbangladesh.com/)** is the home of the Bangladeshi Minecraft Society (BMS), a Java and Bedrock survival server. One site covers everything a player needs, from the first join to a delivered order.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.minecraftbangladesh.com/store/"><img src="assets/projects/bms-store.jpg" width="100%" alt="BMS store with category tabs, a Battle Pass banner and three rank cards priced in taka" /></a>
+      <h3>The store</h3>
+      Ranks, Cosmic Shards, crates and keys, cosmetics, pets and mounts, name tags and a Battle Pass. Priced in taka and paid with bKash. Staff verify the payment, then the order is delivered in game.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.minecraftbangladesh.com/guide/"><img src="assets/projects/bms-guide.jpg" width="100%" alt="BMS server guide with illustrated topic cards for farming, cooking, brewery and potion brewing" /></a>
+      <h3>The guide</h3>
+      16 illustrated topics with short clips: farming, cooking, brewing, the forge, fishing, dungeons, bosses, enchants, jobs, quests and more. It keeps track of what you've finished.
+    </td>
+  </tr>
+</table>
+
+| On the site | What it does |
+|---|---|
+| **[Leaderboards](https://www.minecraftbangladesh.com/stats/)** | Season standings for players, clans, PvP, King of the Hill, minigames and quests |
+| **[Vote and earn](https://www.minecraftbangladesh.com/vote/)** | Daily voting across five server lists, with rewards that wait until you're online |
+| **[News](https://www.minecraftbangladesh.com/news/)** | Season announcements, event results and an archive |
+| **[How to join](https://www.minecraftbangladesh.com/join/)** | Separate steps for Java and Bedrock, also [in Bangla](https://www.minecraftbangladesh.com/bn/) |
+| **My orders** | Cart, checkout and order history tied to a Minecraft username |
+
+## More live projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://epipredict.vercel.app/"><img src="assets/projects/epipredict.jpg" width="100%" alt="EpiPredict landing page: Predict risk earlier. Act with greater precision." /></a>
+      <h3><a href="https://epipredict.vercel.app/">EpiPredict</a></h3>
+      Decision support for epidemiological forecasting and public-health planning.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bakesmart-eosin.vercel.app/"><img src="assets/projects/bakesmart.jpg" width="100%" alt="BakeSmartBD bakery home page with cakes, cookies and pastries" /></a>
+      <h3><a href="https://bakesmart-eosin.vercel.app/">Bake Smart</a></h3>
+      Cake ordering with a real-time 3D cake builder. MERN and Three.js.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://hytalebangladesh.vercel.app/"><img src="assets/projects/hytale.jpg" width="100%" alt="Hytale Bangladesh community page set in a forest ruin" /></a>
+      <h3><a href="https://hytalebangladesh.vercel.app/">Hytale Bangladesh</a></h3>
+      Community site for an extraction-style MMORPG server. React and Node.
+    </td>
+    <td valign="top">
+      <a href="https://bento-clone-five.vercel.app/"><img src="assets/projects/bento.jpg" width="100%" alt="BentoPortfolio landing page: Create your beautiful portfolio" /></a>
+      <h3><a href="https://bento-clone-five.vercel.app/">Bento Clone</a></h3>
+      Link-in-bio builder with animated layouts and full accounts. React, Node and MongoDB.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://rustbd-rouge.vercel.app/"><img src="assets/projects/rustbd.jpg" width="100%" alt="SEA Rust BD server site with connect and Discord buttons" /></a>
+      <h3><a href="https://rustbd-rouge.vercel.app/">Rust BD</a></h3>
+      Live status and onboarding for a Southeast Asian Rust server. React, Vite and Tailwind.
+    </td>
+    <td valign="top">
+      <a href="https://crpstore.vercel.app/"><img src="assets/projects/celestial.jpg" width="100%" alt="Celestial Roleplay title screen" /></a>
+      <h3><a href="https://crpstore.vercel.app/">Celestial Roleplay</a></h3>
+      Portal connecting a roleplay server's stores, businesses and departments. React.
+    </td>
+  </tr>
+</table>
+
+## Source you can read
+
+| Repository | What it is | Built with |
+|---|---|---|
+| **[CoreEcoEnchantAddon](https://github.com/KaiserFahim/CoreEcoEnchantAddon)** | Scrolls, dust, slot increasers, orbs and an enchanter shop for EcoEnchants | Java, Paper |
+| **[BMSFarmingFeatures](https://github.com/KaiserFahim/BMSFarmingFeatures)** | CustomCrops integration for 12 crops: sprinklers, greenhouses, crows and seasonal rules | Java, Paper |
+| **[BMSQuestRewards](https://github.com/KaiserFahim/BMSQuestRewards)** | Quest Points kept apart from server money, with a configurable quest shop | Java, Bukkit |
+| **[3D Fruit Ninja](https://github.com/KaiserFahim/3D-Fruit-Ninja)** | Sword-slicing arcade game, a CSE423 team project | Python, OpenGL |
+
+## Contributions
+
+<img src="assets/contributions.svg" width="100%" alt="Calendar of my GitHub contributions over the last year, with totals, active days and longest streak" />
+
+## Skills
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,dart,cpp,c,cs,lua,php,html,css" alt="Python, Java, JavaScript, TypeScript, Dart, C++, C, C#, Lua, PHP, HTML, CSS" />
+
+**Frameworks and libraries**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,express,django,dotnet,flutter,tailwind,threejs,tensorflow" alt="React, Next.js, NestJS, Node.js, Express, Django, .NET, Flutter, Tailwind CSS, Three.js, TensorFlow" />
+
+Also NumPy, Pandas, Motion, and the OpenAI, Groq and Gemini APIs.
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" alt="PostgreSQL, MySQL, MongoDB, Supabase" />
+
+Also Oracle and SQL Server.
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,docker,linux,postman,vercel,vscode" alt="Git, Docker, Linux, Postman, Vercel, VS Code" />
+
+Also Conda and VirtualBox.
+
+**Game servers:** Minecraft, Hytale, Rust, FiveM, RedM, DayZ, ARK, Unturned and Project Zomboid.
 
 ---
 
-# 🔹 About Me
 <p align="center">
-I am <strong>Kaiser Fahim</strong>, a developer who loves building, learning and improving every day.<br>
-I enjoy working with modern technologies and developing creative solutions.<br>
-📫 Email: <strong>kaiser.fahim.12@gmail.com</strong>
-</p>
-
----
-
-# 🔹 Languages
-<p align="center">
-<span><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"></span>
-<span><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"></span>
-<span><img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"></span>
-</p>
-
----
-
-# 🔹 Frameworks
-<p align="center">
-<span><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"></span>
-</p>
-
----
-
-# 🔹 Databases
-<p align="center">
-<span><img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=Oracle&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white"></span>
-</p>
-
----
-
-# 🔹 Tools & Libraries
-<p align="center">
-<span><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB"></span>
-<span><img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"></span>
-<br/>
-<span><img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Conda-342B029?style=for-the-badge&logo=anaconda&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=virtualbox&logoColor=white"></span>
-</p>
-
----
-
-# 🔹 Animated Status
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&labelColor=2d2d2d" />
-  <img src="https://img.shields.io/badge/Currently-Coding-ff69b4?style=for-the-badge&logo=visual-studio-code" />
-  <img src="https://c.tenor.com/8l0q9mXJ9U0AAAAi/typing-gif.gif" width="110" />
-</p>
-
----
-
-# 🔹 What I Am Doing Now  
-I am working on multiple development projects.
----
-
-# 🔹 Discord Live Status  
-<p align="center">
-  <a href="https://discord.com/users/315165621765537795" target="_blank">
-    <img src="https://lanyard.cnrad.dev/api/315165621765537795"
-         alt="Discord Status"
-         style="border-radius:8px;">
-  </a>
-</p>
-
----
-
-# 🔹 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KaiserFahim&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaiserFahim&theme=tokyonight" height="160" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaiserFahim&layout=compact&theme=tokyonight" height="160" />
-</p>
-
----
-
-# 🔹 Socials  
-<p align="center">
-  <a href="mailto:kaiser.fahim.12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-kaiser.fahim.12@gmail.com-red?style=for-the-badge&logo=gmail">
-  </a>
-  <a href="https://www.facebook.com/Fahim.Kaiser/">
-    <img src="https://img.shields.io/badge/Facebook-Kaiser_Fahim-blue?style=for-the-badge&logo=facebook">
-  </a>
-  <a href="https://www.instagram.com/kaiserfahim/">
-    <img src="https://img.shields.io/badge/Instagram-Kaiser_Fahim-f2003c?style=for-the-badge&logo=instagram">
-  </a>
-  <a href="https://www.linkedin.com/in/kaiserfahim/">
-    <img src="https://img.shields.io/badge/LinkedIn-Kaiser_Fahim-blue?style=for-the-badge&logo=linkedin">
-  </a>
+  Open to freelance work, collaborations and engineering roles.<br />
+  <a href="mailto:kaiser.fahim.12@gmail.com"><b>kaiser.fahim.12@gmail.com</b></a>
+  <br /><br />
+  <a href="https://www.facebook.com/Fahim.Kaiser/">Facebook</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/kaiserfahim/">Instagram</a>
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=KaiserFahim&style=flat-square&color=0e7fb8" alt="Profile views" />
 </p>
