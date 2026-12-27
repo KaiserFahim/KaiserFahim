@@ -1,7 +1,7 @@
-<a href="https://kaiserfahim.vercel.app/developing"><img src="assets/header.svg" width="100%" alt="Kaiser Fahim. I build for real users. Full-stack products and the game servers behind them. CSE graduate of BRAC University, Dhaka, Bangladesh." /></a>
+<a href="https://www.kaiserfahim.dev"><img src="assets/header.svg" width="100%" alt="Kaiser Fahim. I build for real users. Full-stack products and the game servers behind them. CSE graduate of BRAC University, Dhaka, Bangladesh." /></a>
 
 <p align="center">
-  <a href="https://kaiserfahim.vercel.app/developing"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.kaiserfahim.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://raw.githubusercontent.com/KaiserFahim/Kaiser-Portfolio-Database/main/cv/kaiser-fahim-cv.pdf"><b>CV</b></a> &nbsp;·&nbsp;
   <a href="mailto:kaiser.fahim.12@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/kaiserfahim/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
