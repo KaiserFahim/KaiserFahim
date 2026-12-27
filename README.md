@@ -8,7 +8,7 @@
   <a href="https://discord.com/users/315165621765537795"><b>Discord</b></a>
 </p>
 
-I'm a backend and full-stack developer who builds web products, then runs the servers and databases underneath them. Most of my recent work is for a Minecraft network: its website, its store and custom Java plugins for the server.
+I'm a backend and full stack developer who builds web products, then runs the servers and databases underneath them. Most of my recent work is for multiple networks: their websites, their stores and custom plugins.
 
 <img src="https://raw.githubusercontent.com/KaiserFahim/KaiserFahim/main/assets/KaiserFahimIntro.gif" width="100%" alt="Kaiser Fahim animated intro" />
 
